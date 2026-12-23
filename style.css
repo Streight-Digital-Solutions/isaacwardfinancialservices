@@ -75,7 +75,7 @@ p{
 /*------------   SECTIONS  --------------*/
 /*---------------------------------------*/
 
-/* HERO SECTION */
+/*----- HERO SECTION -----*/
 .hero-section{
     margin:0;
     display: block;
@@ -174,7 +174,6 @@ p{
     &:hover{
         backdrop-filter: none;
     }
-
 }
 
 .hero-message{
@@ -286,14 +285,12 @@ section{
     width: 20%;
     border-radius:9vw;
 }
+
 /* PROCESS SECTION */
 .process-section{
     margin:5vw;
     text-align: left;
-    animation: fadeup 5s forwards;
-    timeline-trigger-name: --t;
-    timeline-trigger-source: view();
-    animation-trigger: --t play-once;
+
 }
 .process-grid{
     h1{
@@ -306,15 +303,37 @@ section{
     display:grid;
     grid-template-columns: repeat(auto-fill, minmax(25%, 0.9fr));
 }
-.process-card{
+.process-card1,
+.process-card2,
+.process-card3,
+.process-card4{
     background: #0000003f;
     border-radius:2vw;
     padding:2vw;
     align-items: center;
     text-align: center;
     margin:1vw;
-    animation:flip 2s;
+    timeline-trigger-name: --t;
+    timeline-trigger-source: view();
+    animation-trigger: --t play-once;
 }
+
+.process-card1{
+    animation:slide-right 2s;
+}
+
+.process-card2{
+    animation:slide-right 4s;
+}
+
+.process-card3{
+    animation:slide-right 6s;
+}
+
+.process-card4{
+    animation:slide-right 8s;
+}
+
 .step{
     display: block;
     margin: 0 auto;
@@ -988,9 +1007,9 @@ footer{
         height:8vw;
     }
 }
-/*----------------------------------------------------------------------------------------------------------------*/
-/*-------------------------------------   ANIMATIONS / TRANSITIONS  ----------------------------------------------*/
-/*----------------------------------------------------------------------------------------------------------------*/
+/*-------------------------------------------*/
+/*------   ANIMATIONS / TRANSITIONS  --------*/
+/*-------------------------------------------*/
 
 /* RESOURCES: https://www.youtube.com/watch?v=UmzFk68Bwdk */
 @keyframes glow {
@@ -1042,6 +1061,17 @@ footer{
   }
   to {
    transform: translateY(10vw); 
+    opacity: 1;
+  }
+
+}
+
+@keyframes slide-right {
+  from {transform: translateX(-10px); 
+    opacity: 0;
+  }
+  to {
+   transform: translateX(0px); 
     opacity: 1;
   }
 
