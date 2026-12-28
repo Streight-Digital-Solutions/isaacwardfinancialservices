@@ -5,11 +5,11 @@
   --primary-color--: #001e44;
   --primary-color-transparent--: #001e447d;
   --secondary-color--:#00326adb;
-  --tertiary-color--: #a75600;
-  --tertiary-color-transparent--:#a75600cf;
+  --tertiary-color--: #d8ad2b;
+  --tertiary-color-transparent--:#d8ae2b8a;
 
   --primary-font-color--:#ffffff;
-  --secondary-font-color--: #a75600;
+  --secondary-font-color--: #d8ad2b;
 
   --primary-hover-color--:#018f7a;
   
@@ -52,15 +52,15 @@ html{
 
 .path-graphic{
     position: absolute;
-    bottom:0;
+    bottom:1px;
     margin:0;
     width:100%;
-    z-index:-1;
+    z-index:-2;
     padding:0;
 }
 .backdrop-graphic{
-    height:95%;
-    width:100%;
+    height:100%;
+    width:fit-content;
     position: absolute;
     z-index: -1;
     top:0;
@@ -113,16 +113,22 @@ p{
 .main-background-image{
     position: relative;
     display:block;
-    margin:0;
-    padding:0;
-    width: 100%;
+    margin:0 auto;
+    border-radius:5vw;
+    padding-top:8vw;
+    width: 90%;
     height: 100%;
     z-index:0;
+    filter: drop-shadow(0 0 0.7rem #000000);
 }
 
 .logo{
     position: absolute;
     top:2vw;
+    img{
+        border:solid 2px var(--tertiary-color--);
+    }
+    border: solid 2px var(--tertiary-color--);
     transition: backdrop-filter 1s;
     border-radius: 5vw;
     backdrop-filter: blur(5px) saturate(100%);
@@ -135,6 +141,7 @@ p{
     z-index: 0;
     &:hover{
         backdrop-filter: none;
+        border:solid 2px var(--primary-color--);
     } 
 }
 
@@ -145,10 +152,9 @@ p{
     transition: backdrop-filter 1s;
     backdrop-filter: blur(5px) saturate(100%);
     background: #f0eeee56;
-    border-radius: 5vw;
     height:fit-content;
     top: 2vw;
-    right:2vw;
+    right:5vw;
     width:fit-content;
     justify-content: center;
     animation: fade-up 2s;
@@ -157,6 +163,7 @@ p{
 
     h1{
         display: block;
+        padding-right:1vw;
         font-family: var(--primary-font--);
         font-size: 5vw;
         font-weight: 900;
@@ -202,9 +209,12 @@ p{
 
 /* RESOURCES: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animation_triggers/Using_scroll-triggered_animations */
 .hero-message-box{
+    display: block;
+    margin:0 auto;
     font-family: var(--primary-font--);
     color: var(--primary-font-color--);
     padding:1vw;
+    width: fit-content;
     background: #001e4488;
     backdrop-filter: blur(10px);
     animation: fadeup 5s forwards;
@@ -221,7 +231,7 @@ p{
     height: 5vw;
     margin:0;
     padding:1vw;
-    border: solid 0.5vw #a75600;
+    border: solid 0.5vw var(--secondary-font-color--);
     text-align: center;
 }
 
@@ -495,7 +505,7 @@ section{
 footer{
     z-index: 0;
     bottom:0;
-    position: absolute;
+    position: relative;
     display:flex;
     padding: 0;
     justify-content: center;
