@@ -171,6 +171,9 @@ p{
         margin: auto;
         justify-content: center;
         animation: fadeup 2s;
+        &:hover{
+            color:var(--tertiary-color--);
+        }
     }
 
     h2{
@@ -267,6 +270,11 @@ p{
     &:hover{
         background-color: var(--tertiary-color-transparent--);
         backdrop-filter: blur(10px);
+        a{
+            font-weight: 900;
+            color: var(--primary-color--);
+        }
+        
     }
 }
 
@@ -757,7 +765,16 @@ footer{
   body,html{
     max-width: 600px;
   }
+  .backdrop-graphic{
+    width: 98%;
+    padding:0;
+    margin:0;
+  }
 
+  .path-graphic{
+    width: 100%;
+    bottom:26vw;
+  }
   .divider{
     width:100%;
   }
@@ -852,11 +869,13 @@ footer{
         }
     }
 
- 
-
     .cta-button2{
         align-self: center;
         margin:2vw;
+        font-size: 5vw;
+        a{
+            font-size: 5vw;
+        }
     }
 
     .about-section{
@@ -1101,7 +1120,9 @@ footer{
     }
 
     footer{
+        padding:1vw 0 1vw 0;
         display: block;
+        width:100%;
     }
 
     .footer-left{
