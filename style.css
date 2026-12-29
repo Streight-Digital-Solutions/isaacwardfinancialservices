@@ -280,18 +280,28 @@ p{
 .cta-button2{
     a{
         text-decoration: none;
-        color: var(--primary-font-color--);
+        color: var(--primary-color--);
+        font-weight: 900;
+        &:hover{
+            color:var(--tertiary-color--);
+            backdrop-filter: blur(5px);
+        }
     }
     padding:1vw;
     font-family: var(--primary-font--);
     font-size: 2vw;
     border-radius: 1vw;
     border:none;
-    background-color: var(--tertiary-color--);
-    color: var(--primary-font-color--);
+    background-color: var(--tertiary-color-transparent--);
+    color: var(--primary-color--);
+    font-weight: 900;
     backdrop-filter: blur(5px);
     &:hover{
-        background-color: var(--primary-color--);
+        background-color: var(--primary-color-transparent--);
+        color:var(--tertiary-color--);
+        a{
+             color:var(--tertiary-color--);
+        }
     }
 }
 
