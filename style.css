@@ -862,20 +862,37 @@ footer{
         padding:2vw;
         font-size: 5vw;
     }
+
     .hero-message-box{
+        width: fit-content;
+        margin:0 0 0 50%;
+    }
+
+    .hero-message{
         margin:0;
+        width:fit-content;
+        height:fit-content;
     }
+
     .slogan{
-        font-size: 4.5vw; 
+        font-size: 5vw;
+        width: fit-content;
+        padding:0;
+        h1{
+            padding: 0;
+            margin:0;
+        }
     }
+
     .message-and-buttons{
         display: block;
         position: absolute;
-        width:50%;
+        width:100%;
         top:20vw;
         right:4vw;
         justify-content: center;
     }
+
     .cta-buttons{
         margin:0 auto;
         width:100%;
@@ -883,7 +900,7 @@ footer{
         height:fit-content;
         a{
             padding:0;
-            font-size:2.9vw;
+            font-size:4vw;
         }
     }
 
