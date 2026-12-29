@@ -263,7 +263,7 @@ p{
     border-radius: 1vw;
     border:none;
     padding:1vw;
-    background: #001e4488;
+    background: #001e44c2;
     backdrop-filter: blur(10px);
     color: var(--primary-font-color--);
     &:hover{
