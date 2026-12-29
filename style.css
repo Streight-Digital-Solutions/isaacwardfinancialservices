@@ -217,7 +217,7 @@ p{
     color: var(--primary-font-color--);
     padding:1vw;
     width: fit-content;
-    background: #001e44;
+    background: #001e44d4;
     backdrop-filter: blur(10px);
     animation: fadeup 5s forwards;
     timeline-trigger-name: --t;
@@ -263,7 +263,7 @@ p{
     border-radius: 1vw;
     border:none;
     padding:1vw;
-    background: #001e44db;
+    background: #001e4488;
     backdrop-filter: blur(10px);
     color: var(--primary-font-color--);
     &:hover{
