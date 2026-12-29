@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="2229.7192mm"
+   width="2287.719mm"
    height="8758.873mm"
-   viewBox="0 0 2229.7192 8758.873"
+   viewBox="0 0 2287.719 8758.873"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="mm"
-     inkscape:zoom="0.031299556"
-     inkscape:cx="8849.9658"
-     inkscape:cy="19600.917"
+     inkscape:zoom="0.25039645"
+     inkscape:cx="8266.8904"
+     inkscape:cy="668.9392"
      inkscape:window-width="1920"
      inkscape:window-height="991"
      inkscape:window-x="-9"
@@ -122,7 +122,7 @@
   <path
      id="path2"
      style="fill:#d8ae2b;fill-opacity:0.542374;stroke:none;stroke-width:2.89999"
-     d="M 2229.7192,1032.5901 69.712231,3776.1976 2249.3133,5820.6358 V 5329.9794 L 512.03665,3737.3447 2229.7192,1600.4392 Z m 0,4807.4721 -540.8243,583.1534 L 0,4749.0126 v 657.5094 l 1363.2194,1383.0511 c 0,0 -1361.966449,1493.0225 -1363.2194,1521.3929 v 447.907 L 2249.3133,6291.5775 Z"
+     d="M 2287.719,1001.947 69.712231,3776.1976 2287.719,5866.4786 V 5352.1692 L 512.03665,3737.3447 2287.719,1542.323 Z m 0,4864.5316 -598.8241,556.737 L 0,4749.0126 v 657.5094 l 1363.2194,1383.0511 c 0,0 -1361.966449,1493.0225 -1363.2194,1521.3929 v 447.907 L 2287.719,6364.4869 Z"
      sodipodi:nodetypes="cccccccccccccccc" />
   <path
      style="fill:#d8ae2b;fill-opacity:0.542374;stroke:none;stroke-width:2.89999"

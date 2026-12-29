@@ -58,6 +58,7 @@ html{
     z-index:-2;
     padding:0;
 }
+
 .backdrop-graphic{
     height:100%;
     width:fit-content;
@@ -149,9 +150,10 @@ p{
 .branding{
     position: absolute;
     display: flex;
+    border: solid 2px var(--tertiary-color--);
     transition: backdrop-filter 1s;
     backdrop-filter: blur(5px) saturate(100%);
-    background: #f0eeee56;
+    background: #001e4450;
     height:fit-content;
     top: 2vw;
     right:5vw;
@@ -167,13 +169,10 @@ p{
         font-family: var(--primary-font--);
         font-size: 5vw;
         font-weight: 900;
-        color:var(--primary-color--);
+        color:var(--primary-font-color--);
         margin: auto;
         justify-content: center;
         animation: fadeup 2s;
-        &:hover{
-            color:var(--tertiary-color--);
-        }
     }
 
     h2{
@@ -206,7 +205,7 @@ p{
     position: absolute;
     width:50%;
     top:20vw;
-    right:2vw;
+    right:4vw;
     justify-content: center;
 }
 
@@ -218,7 +217,7 @@ p{
     color: var(--primary-font-color--);
     padding:1vw;
     width: fit-content;
-    background: #001e4488;
+    background: #001e44;
     backdrop-filter: blur(10px);
     animation: fadeup 5s forwards;
     timeline-trigger-name: --t;
@@ -371,6 +370,7 @@ section{
         backface-visibility: hidden;
         height:100%;
         z-index: 1;
+        filter:drop-shadow(0 0 0.9rem #000000);
         animation: glow 2s;
     }
 
@@ -379,6 +379,7 @@ section{
         height:100%;
         z-index: 0;
         transform:rotateY(180deg);
+        filter:drop-shadow(0 0 0.9rem #6e6d6d);
         backface-visibility: hidden;
     }
 }
@@ -391,8 +392,9 @@ section{
     background: #001e4488;
     backdrop-filter: blur(2px);
     padding:2vw;
-
+    animation: none;
 }
+
 .process-grid{
     h1{
         margin: 0;
@@ -894,7 +896,7 @@ footer{
     }
 
     .cta-buttons{
-        margin:0 auto;
+        margin:2vw auto;
         width:100%;
         padding:0;
         height:fit-content;
@@ -1243,7 +1245,7 @@ footer{
 }
 
 @keyframes slide-right {
-  from {transform: translateX(-10px); 
+  from {transform: translateX(-400px); 
     opacity: 0;
   }
   to {
